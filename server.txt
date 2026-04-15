@@ -1,0 +1,9 @@
+177.155.199.143:28015: [color white][color green] [Macho-[color yellow]Craft] [color yellow]- WIPADO DE MAPA | [color green]ONLINE |             [color red][Anti-Cheat]
+0:0:
+0:0:
+0:0: Se der versão imcompatible siga esses passos abaixo
+0:0: 1- Ajuste a hora do seu PC va em ajustar data/hora e sincronizar
+0:0: 2- se nao resolver é porque atualizamos feche o jogo e use o Legacy Update.exe
+0:0: 3- caso se nao resolver abra um TICKET no discord e explique la
+0:0:[color yellow]discord.gg/invite/6pZqgtH4Wj
+0:0:[color red]www.youtube.com/c/Dekasete
