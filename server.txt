@@ -1,4 +1,4 @@
-177.155.199.143:28015: [color green] [Macho-[color yellow]Craft] [color cyan]- WIPADO FULL -[color red] RAID OFF POR 48h |     [color green][Anti-Cheat]
+177.155.199.143:28015: [color green] [Macho-[color yellow]Craft] [color cyan]- WIPADO FULL -[color green]| RAID OFF POR 48h |
 0:0:
 0:0:
 0:0: Se der versão imcompatible siga esses passos abaixo
